@@ -1,0 +1,24 @@
+# Agent runtime/config entrypoints are tracked from the vault, not this repo.
+AGENTS.md
+CLAUDE.md
+.agents/
+.codex/
+.claude/
+.mcp.json
+
+# Third-party reference checkouts are kept as their own upstream repos.
+/hermes-agent/
+/opencode-agent/
+
+# Local runtime noise.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and OS files.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
